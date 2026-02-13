@@ -1,0 +1,71 @@
+.footer {
+    background-color: var(--color-primary);
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .content {
+        display: flex;
+        justify-content: space-between;
+        a, p {
+            color: var(--color-white);
+        }
+
+    }
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    .socials {
+        display: flex;
+        gap: 16px;
+        .socialLink {
+            height: 40px;
+            width: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: var(--color-white);
+            border-radius: 50px;
+            img {
+                width: 24px;
+                height: 24px;
+            }
+        }
+    }
+    .footerLogo {
+        width: 72px;
+        height: 72px;
+    }
+}
+.specialistColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    .columnTitle {
+        color: var(--color-white);
+    }
+    .specialistList {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  
+  font-style: normal; 
+  h4 {
+    color: var(--color-white);
+  }
+}
+
+.contactItem {
+    display: flex;
+    gap: 10px;
+}

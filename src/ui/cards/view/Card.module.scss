@@ -1,0 +1,15 @@
+
+.card {
+  background-color: var(--color-primary-bg); 
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: 0.2s ease;
+  height: 100%; 
+
+  &:hover {
+    background-color: var(--color-bg-soft); 
+  }
+}
